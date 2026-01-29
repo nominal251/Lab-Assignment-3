@@ -14,6 +14,7 @@ public class DollarBills : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        //calculate number of specific bills, and then subtract the counted value
         while (target >= 100)
         {
             target = target - 100;
@@ -51,11 +52,6 @@ public class DollarBills : MonoBehaviour
         }
 
         //display results in console
-        Debug.Log(hundreds + " Hundreds");
-        Debug.Log(fifties + " Fifties");
-        Debug.Log(twenties + " Twenties");
-        Debug.Log(tens + " Tens");
-        Debug.Log(fives + " Fives");
-        Debug.Log(ones + " Ones");
+        Debug.Log("Dollar Bills Problems: " + hundreds + " Hundreds, " + fifties + " Fifties, " + twenties + " Twenties, " + tens + " Tens, " + fives + " Fives, " + ones + " Ones");
     }
 }
